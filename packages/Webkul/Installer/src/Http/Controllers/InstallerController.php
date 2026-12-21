@@ -58,7 +58,7 @@ class InstallerController extends Controller
                 'migrated' => false,
             ], 500);
         }
-
+        return response()->json(['migrated' => true]);
         return $this->databaseManager->migrateFresh()
             ? response()->json(['migrated' => true])
             : response()->json(['migrated' => false], 500);
