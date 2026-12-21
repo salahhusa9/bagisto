@@ -17,6 +17,9 @@ class CanInstall
      */
     public function handle(Request $request, Closure $next)
     {
+        if ($request->is('up')) {
+            return $next($request);
+        }
         if ($this->isAlreadyInstalled()) {
             if ($this->isInstallerRequest($request)) {
                 if (! $request->ajax()) {
