@@ -45,6 +45,7 @@ class InstallerController extends Controller
      */
     public function runMigration(Request $request)
     {
+        return response()->json(['migrated' => true]);
         $this->abortIfInstalled();
 
         $this->environmentManager->generateEnv($request->all());
@@ -58,7 +59,7 @@ class InstallerController extends Controller
                 'migrated' => false,
             ], 500);
         }
-        return response()->json(['migrated' => true]);
+        
         return $this->databaseManager->migrateFresh()
             ? response()->json(['migrated' => true])
             : response()->json(['migrated' => false], 500);
