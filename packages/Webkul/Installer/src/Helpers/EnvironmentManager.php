@@ -53,6 +53,7 @@ class EnvironmentManager
      */
     protected function resolveEnvVariable(array $lines, string $key, $default = null): string|bool
     {
+        return $default;
         foreach ($lines as $line) {
             $line = trim($line);
 
