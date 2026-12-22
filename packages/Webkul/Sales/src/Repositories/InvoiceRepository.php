@@ -65,7 +65,7 @@ class InvoiceRepository extends Repository
                 'base_currency_code' => $order->base_currency_code,
                 'channel_currency_code' => $order->channel_currency_code,
                 'order_currency_code' => $order->order_currency_code,
-                'order_address_id' => $order->billing_address->id,
+                // 'order_address_id' => $order->billing_address->id, error   SQLSTATE[42S22]: Column not found: 1054 Unknown column 'order_address_id' in 'field list'  
             ]);
 
             foreach ($data['invoice']['items'] as $itemId => $qty) {

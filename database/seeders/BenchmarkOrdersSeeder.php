@@ -6,6 +6,7 @@ use Illuminate\Database\Seeder;
 use Webkul\Customer\Models\Customer;
 use Webkul\Product\Models\Product;
 use Webkul\Sales\Tests\Concerns\OrderTestBench;
+use Illuminate\Support\Facades\Event;
 
 class BenchmarkOrdersSeeder extends Seeder
 {
@@ -26,9 +27,11 @@ class BenchmarkOrdersSeeder extends Seeder
                 $customers->random(),
             );
 
-            if ($i % 10 !== 0) {
+            //for base on sales.invoice.save.after event because checkout.order.save.after he don't triggered
+            // if ($i % 10 !== 0) {
                 $this->invoiceOrder($order);
-            }
+            // }
+            info('Finished creating order number: ' . $i);
         }
     }
 }
