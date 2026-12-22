@@ -5,7 +5,7 @@ namespace Database\Seeders;
 use Illuminate\Database\Seeder;
 use Webkul\Customer\Models\Customer;
 use Webkul\Product\Models\Product;
-use Webkul\Sales\Tests\Concerns\OrderTestBench;
+use Database\Seeders\OrderTestBench;
 use Illuminate\Support\Facades\Event;
 
 class BenchmarkOrdersSeeder extends Seeder
