@@ -58,7 +58,7 @@ class AppServiceProvider extends ServiceProvider
                 'form_params' => [
                     'event_name' => 'sale_bagisto',
                     'value' => $total,
-                    'timestamp' => $data->created_at,
+                    'timestamp' => $data->created_at->format('Y-m-d H:i:s'),
                     'scope_value' => '*'
                 ]
             ];
