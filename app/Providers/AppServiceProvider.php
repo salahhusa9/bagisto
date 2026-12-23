@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use Barryvdh\Debugbar\Facades\Debugbar;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\ParallelTesting;
 use Illuminate\Support\Facades\Request;
@@ -58,7 +59,7 @@ class AppServiceProvider extends ServiceProvider
                 'form_params' => [
                     'event_name' => 'sale_bagisto',
                     'value' => $total,
-                    'timestamp' => $data->created_at->format('Y-m-d H:i:s'),
+                    'timestamp' => Carbon::parse($data->created_at)->format('Y-m-d H:i:s'),
                     'scope_value' => '*'
                 ]
             ];
