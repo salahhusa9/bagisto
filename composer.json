@@ -54,12 +54,12 @@
         "stripe/stripe-php": "^17.3",
         "symfony/brevo-mailer": "^7.4",
         "symfony/http-client": "^7.4",
+        "fakerphp/faker": "^1.23",
         "web-token/jwt-framework": "^4.1"
     },
     "require-dev": {
         "bagisto/laravel-datafaker": "2.3.*",
         "barryvdh/laravel-debugbar": "^4.3",
-        "fakerphp/faker": "^1.23",
         "laravel/boost": "^2.1",
         "laravel/pint": "^1.19",
         "mockery/mockery": "^1.6",
