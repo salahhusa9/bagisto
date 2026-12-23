@@ -23,6 +23,7 @@
         "diglactic/laravel-breadcrumbs": "^10.0",
         "elasticsearch/elasticsearch": "^8.10",
         "enshrined/svg-sanitize": "^1.0",
+        "fakerphp/faker": "^1.23",
         "guzzlehttp/guzzle": "^7.0.1",
         "intervention/image": "^4.2",
         "kalnoy/nestedset": "^7.0",
@@ -59,7 +60,6 @@
     "require-dev": {
         "bagisto/laravel-datafaker": "2.3.*",
         "barryvdh/laravel-debugbar": "^4.3",
-        "fakerphp/faker": "^1.23",
         "laravel/boost": "^2.1",
         "laravel/pint": "^1.19",
         "mockery/mockery": "^1.6",
